@@ -1,0 +1,44 @@
+openapi: 3.0.0
+info:
+  title: Pet Shop API
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:4000
+
+paths:
+  /animals:
+    get:
+      summary: Get animals
+      responses:
+        200:
+          description: OK
+    post:
+      summary: Create animal
+      responses:
+        201:
+          description: Created
+
+  /categories:
+    get:
+      summary: Get categories
+      responses:
+        200:
+          description: OK
+    post:
+      summary: Create category
+      responses:
+        201:
+          description: Created
+
+  /animals-with-categories:
+    get:
+      summary: Get relations
+      responses:
+        200:
+          description: OK
+    post:
+      summary: Create relation
+      responses:
+        201:
+          description: Created
